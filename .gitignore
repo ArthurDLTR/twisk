@@ -1,0 +1,13 @@
+#On ignore les fichiers compilés
+*.class
+*.o
+*.so
+
+#on ignore les dossiers générés par intelliJ
+.idea
+*.xml
+*.iml
+
+*.MF
+src/out/*
+out/production
